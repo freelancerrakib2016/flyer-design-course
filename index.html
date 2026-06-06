@@ -86,11 +86,6 @@ body{
   box-shadow:0 5px 20px rgba(0,0,0,0.08);
 }
 
-.playlist h3{
-  margin-bottom:15px;
-  font-size:20px;
-}
-
 .video-item{
   padding:14px;
   margin-bottom:10px;
@@ -101,15 +96,11 @@ body{
   font-size:15px;
 }
 
-.video-item:hover{
-  background:#2563eb;
-  color:#fff;
-  transform:translateX(3px);
-}
-
+.video-item:hover,
 .video-item.active{
   background:#2563eb;
   color:#fff;
+  transform:translateX(3px);
 }
 
 /* VIDEO BOX */
@@ -119,11 +110,6 @@ body{
   padding:25px;
   width:100%;
   box-shadow:0 5px 20px rgba(0,0,0,0.08);
-}
-
-.video-box h2{
-  margin-bottom:18px;
-  font-size:24px;
 }
 
 .video-wrapper{
@@ -144,30 +130,6 @@ body{
   top:0;
 }
 
-/* RIGHT PANEL */
-.right-panel{
-  background:#fff;
-  border-radius:18px;
-  padding:20px;
-  height:82vh;
-  box-shadow:0 5px 20px rgba(0,0,0,0.08);
-}
-
-.right-panel h3{
-  margin-bottom:15px;
-  font-size:20px;
-}
-
-.right-panel ul{
-  list-style:none;
-}
-
-.right-panel ul li{
-  padding:12px 0;
-  border-bottom:1px solid #eee;
-  font-size:15px;
-}
-
 /* NEXT BUTTON */
 .next-btn{
   margin-top:20px;
@@ -178,12 +140,19 @@ body{
   border-radius:12px;
   cursor:pointer;
   font-size:16px;
-  transition:0.3s;
 }
 
 .next-btn:hover{
   background:#1d4ed8;
-  transform:translateY(-2px);
+}
+
+/* RIGHT PANEL */
+.right-panel{
+  background:#fff;
+  border-radius:18px;
+  padding:20px;
+  height:82vh;
+  box-shadow:0 5px 20px rgba(0,0,0,0.08);
 }
 
 /* FOOTER */
@@ -194,116 +163,25 @@ body{
   margin-top:60px;
 }
 
-.footer-container{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:40px;
-}
-
-.footer-logo{
-  font-size:24px;
-  font-weight:700;
-  margin-bottom:15px;
-}
-
-.footer p{
-  color:#cbd5e1;
-  line-height:1.7;
-  font-size:14px;
-}
-
-.footer h3{
-  margin-bottom:18px;
-  font-size:18px;
-}
-
-.footer-links{
-  list-style:none;
-}
-
-.footer-links li{
-  margin-bottom:10px;
-}
-
-.footer-links li a{
-  color:#cbd5e1;
-  text-decoration:none;
-  transition:0.3s;
-}
-
-.footer-links li a:hover{
-  color:#3b82f6;
-  padding-left:5px;
-}
-
-.footer-social{
-  display:flex;
-  gap:12px;
-  margin-top:15px;
-}
-
-.footer-social a{
-  width:42px;
-  height:42px;
-  background:#1e293b;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  border-radius:50%;
-  color:#fff;
-  text-decoration:none;
-  transition:0.3s;
-}
-
-.footer-social a:hover{
-  background:#2563eb;
-  transform:translateY(-3px);
-}
-
 .footer-bottom{
-  border-top:1px solid rgba(255,255,255,0.1);
-  margin-top:40px;
-  padding-top:20px;
   text-align:center;
+  margin-top:20px;
   color:#94a3b8;
   font-size:14px;
 }
 
-/* RESPONSIVE */
 @media(max-width:1100px){
   .course-layout{
     grid-template-columns:1fr;
   }
-
-  .playlist,
-  .right-panel{
+  .playlist,.right-panel{
     height:auto;
   }
 }
 
-@media(max-width:768px){
-
-  .navbar{
-    padding:15px 4%;
-  }
-
-  .course-layout{
-    padding:15px 3%;
-  }
-
-  .video-box{
-    padding:18px;
-  }
-
-  .course-title{
-    font-size:24px;
-    padding:0 10px;
-  }
-
-}
-
   </style>
 </head>
+
 <body>
 
 <!-- NAVBAR -->
@@ -314,13 +192,15 @@ body{
     <ul class="nav-links">
 
       <li>
-        <a href="https://freelancerrakib2016.github.io/Graphics-Design--home-pages/" target="_blank">
+        <a href="https://freelancerrakib2016.github.io/Graphics-Design--home-pages/?fbclid=IwY2xjawR2e_BleHRuA2FlbQIxMABzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeK3SAcmZloMKha1oc7OiYDyrdM-5vWTHmDz1SGRb0x1OMF-_ZehPF60tdfJc_aem_Czt4q6_2FG3W5UYQGkl9-w"
+           target="_blank">
           Home
         </a>
       </li>
 
       <li>
-        <a href="https://freelancerrakib2016.github.io/freelancerrakibhasan/" target="_blank">
+        <a href="https://freelancerrakib2016.github.io/freelancerrakibhasan/?fbclid=IwY2xjawR2gM5leHRuA2FlbQIxMABzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEelX6JKjmXkyeZb1GXUZr8kwkaKXklusF42aNi9ztaN-_3zBYTbOkGq7OCWiQ_aem_1oZBO8F356UvaA_FMe6RAQ"
+           target="_blank">
           About
         </a>
       </li>
@@ -337,107 +217,41 @@ body{
 <!-- COURSE SECTION -->
 <section class="course-layout">
 
-  <!-- LEFT PLAYLIST -->
+  <!-- LEFT -->
   <div class="playlist">
     <h3>Flyer Design Playlist</h3>
     <div id="videoList"></div>
   </div>
 
-  <!-- CENTER VIDEO -->
+  <!-- CENTER -->
   <div class="video-box">
-
-    <h2 id="videoTitle">Flyer Design - Part 1</h2>
+    <h2 id="videoTitle"></h2>
 
     <div class="video-wrapper">
-      <iframe
-        id="videoFrame"
-        src="https://drive.google.com/file/d/1dSosl7JzWilKE6XZCAQu7EV5_tk9Q20Y/preview"
-        allow="autoplay"
-        allowfullscreen>
-      </iframe>
+      <iframe id="videoFrame" allow="autoplay" allowfullscreen></iframe>
     </div>
 
-    <button class="next-btn" id="nextButton">
-      Next Video ▶
-    </button>
-
+    <button class="next-btn" id="nextButton">Next Video ▶</button>
   </div>
 
-  <!-- RIGHT PANEL -->
+  <!-- RIGHT -->
   <div class="right-panel">
-
-    <h3>Flyer Design Course</h3>
-
+    <h3>Course Includes</h3>
     <ul>
-      <li>Professional Flyer Design</li>
-      <li>Modern Layout Design</li>
-      <li>Typography Techniques</li>
-      <li>Color Combination</li>
+      <li>Flyer Design</li>
+      <li>Typography</li>
+      <li>Color Theory</li>
+      <li>Layout Design</li>
     </ul>
-
   </div>
 
 </section>
 
 <!-- FOOTER -->
 <footer class="footer">
-
-  <div class="footer-container">
-
-    <div>
-      <div class="footer-logo">Freelancer - Rakib - Hasan</div>
-
-      <p>
-        Professional online graphics design learning platform.
-        Learn Adobe Illustrator, Photoshop, Flyer Design and more
-        from anywhere in Bangladesh.
-      </p>
-
-      <div class="footer-social">
-        <a href="#">F</a>
-        <a href="#">I</a>
-        <a href="#">Y</a>
-      </div>
-    </div>
-
-    <div>
-      <h3>Quick Links</h3>
-
-      <ul class="footer-links">
-        <li><a href="#">Home</a></li>
-        <li><a href="#">Courses</a></li>
-        <li><a href="#">About Us</a></li>
-        <li><a href="#">Contact</a></li>
-      </ul>
-    </div>
-
-    <div>
-      <h3>Popular Courses</h3>
-
-      <ul class="footer-links">
-        <li><a href="#">Flyer Design</a></li>
-        <li><a href="#">Adobe Photoshop</a></li>
-        <li><a href="#">UI/UX Design</a></li>
-        <li><a href="#">Logo Design</a></li>
-      </ul>
-    </div>
-
-    <div>
-      <h3>Contact Info</h3>
-
-      <ul class="footer-links">
-        <li>Email: support@gmail.com</li>
-        <li>Phone: +880 1234-567890</li>
-        <li>Available: 24/7 Support</li>
-      </ul>
-    </div>
-
-  </div>
-
   <div class="footer-bottom">
     © 2026 Graphics Academy LMS. All Rights Reserved.
   </div>
-
 </footer>
 
 <script>
@@ -448,79 +262,48 @@ const videoTitle = document.getElementById("videoTitle");
 const nextButton = document.getElementById("nextButton");
 
 const videos = [
-  {
-    title: "Flyer Design - Part 1",
-    link: "https://drive.google.com/file/d/1dSosl7JzWilKE6XZCAQu7EV5_tk9Q20Y/preview"
-  },
-  {
-    title: "Flyer Design - Part 2",
-    link: "https://drive.google.com/file/d/1lbKwsryciU75-VC8JiFuiNBQXHX9N1W0/preview"
-  },
-  {
-    title: "Flyer Design - Part 3",
-    link: "https://drive.google.com/file/d/18F6uXl7V4a15vaFTAWlHJYVbHd7lZq_x/preview"
-  },
-  {
-    title: "Flyer Design - Part 4",
-    link: "https://drive.google.com/file/d/1hJoSEBlEoBlO8RLtaHzMyjWWtyVHHTmU/preview"
-  },
-  {
-    title: "Flyer Design - Part 5",
-    link: "https://drive.google.com/file/d/1VGfdXYK-Tp8v170QVm_LVwMqSbzb_Oqz/preview"
-  }
+  { title: "Flyer Design - Part 1", link: "https://drive.google.com/file/d/1dSosl7JzWilKE6XZCAQu7EV5_tk9Q20Y/preview" },
+  { title: "Flyer Design - Part 2", link: "https://drive.google.com/file/d/1lbKwsryciU75-VC8JiFuiNBQXHX9N1W0/preview" },
+  { title: "Flyer Design - Part 3", link: "https://drive.google.com/file/d/18F6uXl7V4a15vaFTAWlHJYVbHd7lZq_x/preview" },
+  { title: "Flyer Design - Part 4", link: "https://drive.google.com/file/d/1hJoSEBlEoBlO8RLtaHzMyjWWtyVHHTmU/preview" },
+  { title: "Flyer Design - Part 5", link: "https://drive.google.com/file/d/1VGfdXYK-Tp8v170QVm_LVwMqSbzb_Oqz/preview" },
+  { title: "Flyer Design - Part 6", link: "https://drive.google.com/file/d/1jNBsrVwONRA2yVjo-xq7FhNtzPunZrbF/preview" },
+  { title: "Flyer Design - Part 7", link: "https://drive.google.com/file/d/1fQl-MbFEf0ty58_O70njGju8xQaMEb9s/preview" },
+  { title: "Flyer Design - Part 8", link: "https://drive.google.com/file/d/1uTXAjNulh-ZECclPIGIegADmJs7UACfu/preview" }
 ];
 
 let currentVideo = 0;
 
 function loadVideo(index){
-
   currentVideo = index;
-
   videoFrame.src = videos[index].link;
   videoTitle.innerText = videos[index].title;
 
-  document.querySelectorAll(".video-item")
-    .forEach(el => el.classList.remove("active"));
+  document.querySelectorAll(".video-item").forEach(el => el.classList.remove("active"));
 
   const activeItem = document.querySelector(`[data-index='${index}']`);
-
-  if(activeItem){
-    activeItem.classList.add("active");
-  }
+  if(activeItem) activeItem.classList.add("active");
 }
 
 videos.forEach((video,index)=>{
-
   const div = document.createElement("div");
-
   div.className = "video-item";
   div.innerText = video.title;
   div.setAttribute("data-index", index);
 
-  if(index===0){
-    div.classList.add("active");
-  }
-
-  div.onclick = ()=>{
-    loadVideo(index);
-  };
+  div.onclick = ()=> loadVideo(index);
 
   videoList.appendChild(div);
-
 });
 
 loadVideo(0);
 
 nextButton.onclick = ()=>{
-
   currentVideo++;
-
   if(currentVideo >= videos.length){
     currentVideo = 0;
   }
-
   loadVideo(currentVideo);
-
 };
 
 </script>
